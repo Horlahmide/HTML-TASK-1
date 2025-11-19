@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CBT Examination Page</title>
+  </head>
+  <body>
+    <div class="intro-text">
+      <h1>COMPUTER BASED TEST.</h1>
+      <p>
+        Welcome to the Computer-Based Test (CBT) platform. Please read the
+        following instructions carefully before starting:
+      </p>
+    </div>
+
+    <div class="instruction">
+      <h3>Instruction:</h3>
+      <ol>
+        <li>Login using your Registration Number and Password.</li>
+        <li>Enter your Department</li>
+        <li>Enter your Course code</li>
+        <li>Enter Fullname</li>
+        <li>Enter a valid Email</li>
+        <li>Enter the Submit key to start</li>
+      </ol>
+    </div>
+    <div class="form-box">
+      <form action="">
+        <label for="reg-no">Registration Number:</label>
+        <input
+          type="number"
+          name="reg-no"
+          id="reg-no"
+          required
+          placeholder="000-123-456..."
+        />
+        <br />
+        <br />
+        <label for="dept">Departmental College:</label>
+        <select name="dept" id="dept">
+          <option value="Department of Computer Science">
+            "Department of Computer Science
+          </option>
+          <option value="Department of Software Engineer">
+            Department of Software Engineer
+          </option>
+          <option value="Department of Mass Communication">
+            Department of Mass Communication
+          </option>
+          <option value="Department of Health Science">
+            Department of Health Science
+          </option>
+          <option value="Department of CyberSecurity">
+            Department of CyberSecurity
+          </option>
+        </select>
+        <br />
+        <br />
+        <label for="Course-code">Course Code:</label>
+        <input
+          type="number"
+          name="Course code"
+          id="Course-code"
+          required
+          placeholder="e.g 123456..."
+        />
+        <br />
+        <br />
+        <label for="Fname">Full Name:</label>
+        <input
+          type="text"
+          name="Fname"
+          id="Fname"
+          required
+          placeholder="Tobi James"
+        />
+        <br />
+        <br />
+        <label for="email">Email:</label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          required
+          placeholder="tobi@gmail.com"
+        />
+        <br />
+        <br />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <div class="question">
+      <h3>Read all Instructions stated above properly.</h3>
+      <p>1. What is the capital of Nigeria?</p>
+      <ul>
+        <li>
+          <input type="radio" name="radio" id="radio" /><label for="radio"
+            >Lagos</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio" id="radio" /><label for="radio"
+            >Abuja</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio" id="radio" /><label for="radio"
+            >Port Harcourt</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio" id="radio" /><label for="radio"
+            >Kano</label
+          >
+        </li>
+      </ul>
+      <p>2. What is the boiling point of water at sea level?</p>
+      <ul>
+        <li>
+          <input type="radio" name="radio-2" id="radio" /><label for="radio"
+            >20<sup>o</sup>C</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-2" id="radio" /><label for="radio"
+            >100<sup>o</sup>C</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-2" id="radio" /><label for="radio"
+            >110<sup>o</sup>C</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-2" id="radio" /><label for="radio"
+            >120<sup>o</sup>C</label
+          >
+        </li>
+      </ul>
+      <p>3. Select all programming languages from the list below</p>
+      <ul>
+        <li>
+          <input type="checkbox" name="check-1" id="checkbox" /><label
+            for="checkbox"
+            >HTML</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-2" id="checkbox" /><label
+            for="checkbox"
+            >Python</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-3" id="checkbox" /><label
+            for="checkbox"
+            >CSS</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-4" id="checkbox" /><label
+            for="checkbox"
+            >Java</label
+          >
+        </li>
+      </ul>
+      <p>4. Which of the following are fruits?</p>
+      <ul>
+        <li>
+          <input type="checkbox" name="check-5" id="checkbox" /><label
+            for="checkbox"
+            >Tomato</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-6" id="checkbox" /><label
+            for="checkbox"
+            >Apple</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-7" id="checkbox" /><label
+            for="checkbox"
+            >Carrot</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-8" id="checkbox" /><label
+            for="checkbox"
+            >Banana</label
+          >
+        </li>
+      </ul>
+      <label for="text"
+        >5. Explain the process of photosynthesis in your own words:</label
+      ><br />
+      <textarea name="text" id=""></textarea>
+      <p>6. Which of the following is a mammal?</p>
+      <ul>
+        <li>
+          <input type="radio" name="radio-3" id="radio" /><label for="radio"
+            >Lizard</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-3" id="radio" /><label for="radio"
+            >Snake</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-3" id="radio" /><label for="radio"
+            >Whale</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-3" id="radio" /><label for="radio"
+            >Crocodile</label
+          >
+        </li>
+      </ul>
+      <p>7. Who discovered gravity?</p>
+      <ul>
+        <li>
+          <input type="radio" name="radio-4" id="radio" /><label for="radio"
+            >Albert Einstein</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-4" id="radio" /><label for="radio"
+            >Isaac Newton</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-4" id="radio" /><label for="radio"
+            >Galileo Galilei</label
+          >
+        </li>
+        <li>
+          <input type="radio" name="radio-4" id="radio" /><label for="radio"
+            >Thomas Edison</label
+          >
+        </li>
+      </ul>
+      <p>8. Select all the devices that are input devices:</p>
+      <ul>
+        <li>
+          <input type="checkbox" name="check-9" id="checkbox" /><label
+            for="checkbox"
+            >Keyboard</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-10" id="checkbox" /><label
+            for="checkbox"
+            >Monitor</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-11" id="checkbox" /><label
+            for="checkbox"
+            >Scanner</label
+          >
+        </li>
+        <li>
+          <input type="checkbox" name="check-12" id="checkbox" /><label
+            for="checkbox"
+            >Printer</label
+          >
+        </li>
+      </ul>
+      <label for="textarea"
+        >9. Write briefly about your career goals in technology:</label
+      ><br />
+      <textarea name="textarea" id="textarea"></textarea>
+      <br />
+      <br />
+      <label for="textarea"
+        >10. Share your thoughts on online learning and how it affects your
+        studies:</label
+      >
+      <textarea name="textarea" id="textarea"></textarea>
+    </div>
+    <br />
+    <button type="submit">Submit</button>
+  </body>
+</html>
